@@ -1,0 +1,22 @@
+# Price data: too big for GitHub
+/data/
+
+# Real trade files: private
+/private/
+
+# Passwords and keys
+.env
+.env.*
+!.env.example
+
+# Python leftovers
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Website leftovers
+node_modules/
+.next/
+
+# Mac leftovers
+.DS_Store
