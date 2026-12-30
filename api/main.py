@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -8,9 +9,7 @@ app = FastAPI(title = "F&O trade checkup api")
 # '''we are allowing our site to call our api
 # our site runs at localhost:3000
 # our api runs at localhost:8000'''
-ALLOWED_ORIGINS = [
-    "http://localhost:3000"
-]
+ALLOWED_ORIGINS = os.environ.get("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
 
 app.add_middleware(
     CORSMiddleware,
