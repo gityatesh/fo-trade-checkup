@@ -5,9 +5,9 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI(title = "F&O trade checkup api")
 
 
-'''we are allowing our site to call our api
-our site runs at localhost:3000
-our api runs at localhost:8000'''
+# '''we are allowing our site to call our api
+# our site runs at localhost:3000
+# our api runs at localhost:8000'''
 ALLOWED_ORIGINS = [
     "http://localhost:3000"
 ]
@@ -20,7 +20,7 @@ app.add_middleware(
 )
 
 
-'''our 1st address'''
+# '''our 1st address'''
 @app.get("/health")
 def health() -> dict[str, str]:
     #testing. showing user the api is working
